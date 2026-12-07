@@ -16,8 +16,8 @@ Mahasiswa S1 Computer Science di BINUS University @Semarang. Saya mengerjakan pr
 ### [Pemberi Makan Kucing Otomatis](https://github.com/JoshuaRichardo/MES)
 Proyek tim. Kamera dan model YOLOv8 (Flask + OpenCV) mendeteksi kucing, lalu mengirim sinyal serial ke ESP8266 untuk menggerakkan servo. Perangkat membatasi porsi per waktu makan (pagi, siang, sore) dan mencatat riwayat makan ke Firebase.
 
-### [Prediksi Harga Saham](https://github.com/JoshuaRichardo/UIUX)
-Aplikasi Streamlit yang mengambil data Yahoo Finance dan memprediksi harga 5 hari ke depan dengan model Conv1D (TensorFlow). Model disimpan per ticker supaya tidak perlu dilatih ulang.
+### [Prediksi Harga Saham](https://github.com/JoshuaRichardo/Stock-Prediction)
+Aplikasi Streamlit yang mengambil data Yahoo Finance dan memprediksi harga 5 hari ke depan dengan model Conv1D (TensorFlow). Model disimpan per ticker (IHSG, BBCA, TLKM, GOTO) supaya tidak perlu dilatih ulang, dan antarmukanya diadaptasi dari desain Figma ke Streamlit.
 
 ### [Aplikasi Kasir & Inventaris UMKM (Prototipe)](https://github.com/JoshuaRichardo/Login-page-GSLC-3)
 Prototipe aplikasi mobile dengan React Native (Expo), TypeScript, dan NativeWind. Fiturnya ringkasan kas, status dan pencarian stok, detail barang, dan riwayat transaksi. Datanya masih dummy.
