@@ -35,8 +35,8 @@ Ekstensi Manifest V3 untuk membuat stiker bersuara dari video atau gambar dan au
 ### [Lone Tiger (Game Tank 2D)](https://github.com/JoshuaRichardo/GameDev)
 Proyek tim di Unity (C#) dengan AI musuh, checkpoint, timer speedrun, dan papan peringkat. Tersedia build Windows yang siap dimainkan.
 
-### [Website Fashion "Christian Wijaya"](https://www.figma.com/proto/rkri80Pi8JS7NVK5TrsmyN/Project-HCI?node-id=81-1028&starting-point-node-id=1%3A30&t=OY4dNeB72TX3We1W-1)
-Website untuk brand fashion mewah dengan halaman Home, Product, dan Detail. Tampilannya responsif dan datanya tersimpan di MySQL. Dibuat dengan HTML, CSS, dan JavaScript.
+### [Website Fashion "Christian Wijaya" (UI/UX)](https://www.figma.com/proto/rkri80Pi8JS7NVK5TrsmyN/Project-HCI?node-id=81-1028&starting-point-node-id=1%3A30&t=OY4dNeB72TX3We1W-1)
+Desain UI/UX dan prototipe Figma untuk brand fashion mewah dengan halaman Home, Product, dan Detail. Desainnya diimplementasikan responsif dengan HTML, CSS, JavaScript, dan MySQL.
 
 ## Kontak
 
